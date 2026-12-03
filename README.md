@@ -19,7 +19,11 @@ Before that I spent several years in developer relations: workshops, conference 
 
 ### Good Bards
 
-Good Bards gives marketing teams AI agents that know their brand and remember their business. The code is closed source. This is what runs behind it:
+Good Bards gives marketing teams AI agents that know their brand and remember their business.
+
+<img src="assets/goodbards-big-picture.png" alt="Good Bards loop: collect, analyze, decide, act around your brand. Agents run the loop, you stay in control." width="600" />
+
+The code is closed source. This is what runs behind it:
 
 - **Backend**: Java 25 and Quarkus on Google Cloud Run, PostgreSQL with pgvector, Apache Camel
 - **AI**: LangChain4j agents on Gemini (Vertex AI), retrieval over each customer's own content, and an MCP server that connects the platform to other AI tools
