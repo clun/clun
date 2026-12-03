@@ -13,7 +13,7 @@ I lead the team behind the Data API, the developer interface of Astra DB:
 - Vector search over documents and tables
 - Server-side embeddings (vectorize), so applications send text and not vectors
 - Reranking and hybrid search
-- Client libraries, with a long history on the Java side
+- Client libraries, with a long history on the Java side ([Java client reference](https://docs.datastax.com/en/astra-db-serverless/api-reference/dataapiclient-java.html))
 
 Before that I spent several years in developer relations: workshops, conference talks and sample applications on Apache Cassandra and Astra.
 
