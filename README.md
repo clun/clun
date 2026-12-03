@@ -1,21 +1,37 @@
-### Cedrick Lunven (@clunven)
-![Visitor Count](https://komarev.com/ghpvc/?username=clun&color=blue)
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40"/>
+# Cedrick Lunven
 
-<img width="50%" align="right" src="https://github-readme-stats.vercel.app/api?username=clun&show_icons=true&theme=vue&hide_title=true&count_private=true" />
+Team Lead for the Data API of Astra DB at DataStax, an IBM company.
+Co-founder and CTO of [Good Bards](https://goodbards.com), the agentic AI marketing OS.
+Creator of [FF4j](https://github.com/ff4j/ff4j), feature flags for Java.
 
-I am a Software Engineer at Datastax, and co-founder and CTO of my Startup Goodbards.
+## What I work on
 
-I am a Java geek who created <a href="ff4j.org"/>FF4j</a></b> the leading implementation of Feature Flags for Java. 
-I am interested in all Java things, lately especially on Generative AI
+### Astra DB Data API (DataStax, an IBM company)
 
-[![](https://raw.githubusercontent.com/clun/clun/main/profile-summary-card-output/default/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+I lead the team behind the Data API, the developer interface of Astra DB:
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=clun&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+- Vector search over documents and tables
+- Server-side embeddings (vectorize), so applications send text and not vectors
+- Reranking and hybrid search
+- Client libraries, with a long history on the Java side
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=clun)](https://git.io/streak-stats)
+Before that I spent several years in developer relations: workshops, conference talks and sample applications on Apache Cassandra and Astra.
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=clun&bg_color=ebeaea&color=0f0b0f&line=4c9e6c&point=355728&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+### Good Bards
 
+Good Bards gives marketing teams AI agents that know their brand and remember their business. The code is closed source. This is what runs behind it:
 
+- **Backend**: Java 25 and Quarkus on Google Cloud Run, PostgreSQL with pgvector, Apache Camel
+- **AI**: LangChain4j agents on Gemini (Vertex AI), retrieval over each customer's own content, and an MCP server that connects the platform to other AI tools
+- **Frontend**: Next.js 15, React, Tailwind, 13 interface languages
+- **Product**: multi-tenant workspaces, campaigns, email, social media, marketing automation, customer data platform, events, chatbot
 
+## Open source
+
+- [FF4j](https://github.com/ff4j/ff4j): creator and maintainer, 1,450+ stars
+- [LangChain4j](https://github.com/langchain4j/langchain4j): contributor (Cassandra and Astra DB integrations)
+- DataStax: Astra DB Java client, Astra SDK for Java, Astra CLI
+
+## Contact
+
+[goodbards.com](https://goodbards.com) · [ff4j.org](https://ff4j.org)
