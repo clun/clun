@@ -1,8 +1,8 @@
 # Cedrick Lunven
 
-Team Lead for the Data API of Astra DB at DataStax, an IBM company.
-Co-founder and CTO of [Good Bards](https://goodbards.com), the agentic AI marketing OS.
-Creator of [FF4j](https://github.com/ff4j/ff4j), feature flags for Java.
+- Team Lead for the Data API of Astra DB at DataStax, an IBM company
+- Co-founder and CTO of [Good Bards](https://goodbards.com), the agentic AI marketing OS
+- Creator of [FF4j](https://github.com/ff4j/ff4j), feature flags for Java
 
 ## What I work on
 
@@ -34,4 +34,4 @@ Good Bards gives marketing teams AI agents that know their brand and remember th
 
 ## Contact
 
-[goodbards.com](https://goodbards.com) · [ff4j.org](https://ff4j.org)
+[LinkedIn](https://www.linkedin.com/in/clunven/) · [goodbards.com](https://goodbards.com) · [ff4j.org](https://ff4j.org)
